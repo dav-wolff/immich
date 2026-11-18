@@ -6,6 +6,7 @@ export enum AuthType {
   Password = 'password',
   OAuth = 'oauth',
   Passkey = 'passkey',
+  TrustedHeader = 'trustedheader',
 }
 
 export enum AuthChallengeType {
